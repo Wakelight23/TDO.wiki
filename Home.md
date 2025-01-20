@@ -74,7 +74,7 @@ bugfix: 로그인 오류 해결
 ## 📌 기본 규칙
 1. **소문자 사용**: 모든 브랜치 이름은 영어 소문자로 작성합니다.
    - 언더스코어(_) 대신 하이픈(-)을 사용합니다.
-   - 예: `feature/login-page` (⭕) / `feature_login_page` (❌)
+   - 예: `feat/login-page` (⭕) / `feat_login_page` (❌)
 
 2. **명확하고 간결한 이름**: 브랜치 이름은 30자 이내로 간결하게 작성하며, 작업 내용을 쉽게 이해할 수 있어야 합니다.
 
@@ -98,8 +98,8 @@ bugfix: 로그인 오류 해결
 ## 📌 하위 작업 구분
 큰 작업을 나누어 진행해야 할 경우, **슬래시(/)**를 사용하여 구분합니다.
 - 예: 
-  - `feature/user/authentication`: 사용자 인증 기능
-  - `feature/user/profile-page`: 사용자 프로필 페이지
+  - `feat/user/authentication`: 사용자 인증 기능
+  - `feat/user/profile-page`: 사용자 프로필 페이지
 
 
 ## 📌 예시
