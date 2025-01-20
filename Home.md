@@ -68,6 +68,7 @@ bugfix: 로그인 오류 해결
 | test  | test: 회원가입 API 테스트 추가    |
 | chore | chore: ESLint 설정 파일 수정     |
 
+---
 
 # Git Branch Naming 규칙
 
