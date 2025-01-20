@@ -23,8 +23,7 @@
 | 타입      | 설명                                  | 예시                          |
 |-----------|---------------------------------------|-------------------------------|
 | feat      | 새로운 기능 추가                     | feat: 로그인 API 구현         |
-| bugfix    | 버그 수정                            | bugfix: 사용자 정보 저장 오류 해결 |
-| hotfix    | 긴급 수정                            | hotfix: 배포 환경 변수 수정    |
+| fix       | 버그 수정                            | fix: 사용자 정보 저장 오류 해결 |
 | docs      | 문서 작업                            | docs: README 수정             |
 | style     | 코드 스타일 변경 (공백, 세미콜론 등) | style: 불필요한 공백 제거     |
 | refactor  | 코드 리팩토링 (기능 변화 없음)        | refactor: 함수 분리 및 구조 개선 |
@@ -49,7 +48,7 @@ feat: 로그인 API 구현
 **예시:**
 
 ```markdown
-bugfix: 로그인 오류 해결
+fix: 로그인 오류 해결
 
 - 로그인 시 발생하던 500 오류 수정
 - 잘못된 비밀번호 처리 로직 변경
@@ -84,10 +83,8 @@ bugfix: 로그인 오류 해결
 작업 유형에 따라 아래 접두사를 사용합니다:
 - `feat/`: 새로운 기능 개발
   - 예: `feat/login-page`
-- `bugfix/`: 버그 수정
-  - 예: `bugfix/navbar-alignment`
-- `hotfix/`: 긴급 수정
-  - 예: `hotfix/payment-error`
+- `fix/`: 버그 수정
+  - 예: `fix/navbar-alignment`
 - `docs/`: 문서 작업
   - 예: `docs/readme-update`
 - `test/`: 테스트 코드 작성
@@ -107,8 +104,7 @@ bugfix: 로그인 오류 해결
 | 작업 유형   | 브랜치 이름                | 설명                               |
 |-------------|----------------------------|------------------------------------|
 | 기능 개발   | `feat/login-page`          | 로그인 페이지 개발                |
-| 버그 수정   | `bugfix/user-avatar`       | 사용자 아바타 표시 버그 수정      |
-| 긴급 수정   | `hotfix/payment-error`     | 결제 오류 긴급 수정               |
+| 버그 수정   | `# fix/user-avatar`       | 사용자 아바타 표시 버그 수정      |
 | 문서 작업   | `docs/project-setup-guide` | 프로젝트 세팅 가이드 문서 작성    |
 | 테스트 코드 | `test/user-api`            | 사용자 API 테스트 작성            |
 | 설정 변경   | `chore/update-eslint`      | ESLint 설정 업데이트              |
